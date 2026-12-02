@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yerramsetty Purandeshwar, Aspiring Cybersecurity Engineer</title>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <nav class="tabs" aria-label="Sections">
+      <a href="#home">Home</a>
+      <a href="#work">Projects</a>
+      <a href="#blog">Blog</a>
+      <a href="#education">Education</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#resume">Resume</a>
+    </nav>
+    <button class="theme" id="theme" type="button">Switch theme</button>
+  </header>
+
+  <main>
+    <section class="hero home-only" id="home">
+      <div class="photo"><img src="images/photo.jpg" alt="Photo of Yerramsetty Purandeshwar" width="168" height="168" decoding="async" fetchpriority="high"></div> 
+      <div class="hero-text">
+      <h1>Yerramsetty Purandeshwar</h1>
+      <p class="role">Aspiring cybersecurity engineer</p>
+      <p class="lede">Cybersecurity graduate with hands-on SIEM, web security and network scanning experience, looking for entry-level penetration testing and security roles.</p>
+      </div>
+    </section>
+
+    <section class="block view" id="work">
+      <h2>Projects</h2>
+      <div class="cases">
+        <article class="case crit">
+          <header><h3>Generating Honeypot Alerts using Wazuh</h3><span class="sev">Threat detection</span></header>
+          <p>Integrated a honeypot with the Wazuh SIEM on Azure and VirtualBox, enriching threat feeds with real-world attacker TTPs. This cut incident response time by 40% and improved real-time threat visibility and proactive threat hunting.</p>
+          <p class="more"><a href="https://github.com/Purandesh06" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+          <ul class="tags"><li>Wazuh</li><li>Azure</li><li>VirtualBox</li><li>Honeypot</li></ul>
+        </article>
+        <article class="case high">
+          <header><h3>TCP Port Scanner</h3><span class="sev">Offensive tooling</span></header>
+          <p>A Python script that checks for open TCP ports on authorized systems using multithreaded socket connections, with service detection and banner grabbing.</p>
+          <p class="more"><a href="https://github.com/Purandesh06" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+          <ul class="tags"><li>Python</li><li>Sockets</li><li>Multithreading</li></ul>
+        </article>
+        <article class="case med">
+          <header><h3>Network Scanning with Nmap</h3><span class="sev">Network security</span></header>
+          <p>Network scanning and security analysis using TCP and UDP scans, service detection and vulnerability detection scripts.</p>
+          <p class="more"><a href="https://github.com/Purandesh06" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+          <ul class="tags"><li>Nmap</li><li>TCP/UDP</li><li>NSE scripts</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="block view" id="blog">
+      <h2>Blog</h2>
+      <p class="intro">I write <a href="https://www.githandbook.com" target="_blank" rel="noopener noreferrer">GitHandBook</a>, a practical Git guide for people who want to be productive with Git while they work.</p>
+      <ul class="posts">
+        <li>
+          <span class="label">Start here</span>
+          <div><h3><a href="https://www.githandbook.com" target="_blank" rel="noopener noreferrer">GitHandBook: a practical Git guide</a></h3><p>Learn how Git works while you use it in your daily work, starting with the basic commands.</p><span class="read">githandbook.com</span></div>
+        </li>
+        <li>
+          <span class="label">Section</span>
+          <div><h3><a href="https://www.githandbook.com/prog.php" target="_blank" rel="noopener noreferrer">Programming</a></h3><p>Git practices for everyday programming work.</p><span class="read">githandbook.com</span></div>
+        </li>
+        <li>
+          <span class="label">Section</span>
+          <div><h3><a href="https://www.githandbook.com/merge.php" target="_blank" rel="noopener noreferrer">Merging</a></h3><p>How merging works in Git.</p><span class="read">githandbook.com</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block view" id="education">
+      <h2>Education, experience and achievements</h2>
+      <ol class="timeline">
+        <li>
+          <time>2022 – 2026</time>
+          <div><h3>B.Tech in Computer Science, KL University</h3><p>Guntur, Andhra Pradesh. CGPA: 8.76/10. I also took part in university cultural activities, which built my leadership, teamwork, communication and event management skills.</p></div>
+        </li>
+        <li>
+          <time>Oct – Dec 2025</time>
+          <div><h3>Cyber Security Intern, Slash Mark IT Solutions (OPC) Pvt Ltd</h3><p>Remote. Monitored Windows and Linux logs with the Wazuh SIEM, analyzed logs and investigated system alerts, and helped troubleshoot network-related security events. I documented incident findings and recommended mitigation steps.</p></div>
+        </li>
+        <li>
+          <time>Ongoing</time>
+          <div><h3>CTFs and hands-on security labs</h3><p>Taking part in cybersecurity CTF competitions and security challenges, and working through TryHackMe rooms and Hack The Box beginner-level labs.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block view" id="toolkit">
+      <h2>Toolkit</h2>
+      <dl class="kit">
+        <dt>Offense</dt><dd>Burp Suite, OWASP ZAP, Nmap, Metasploit, SQLmap, Hydra, Nessus</dd>
+        <dt>Recon and OSINT</dt><dd>Maltego, Shodan, SpiderFoot, theHarvester, ExifTool</dd>
+        <dt>Defense</dt><dd>Wazuh (SIEM), Wireshark</dd>
+        <dt>Frameworks</dt><dd>OWASP Top 10, SANS Top 25, MITRE ATT&amp;CK</dd>
+        <dt>Cloud and code</dt><dd>Azure, C, Bash, Python (basics), PowerShell (basics), SQL (basics), JavaScript (basics)</dd>
+        <dt>Certifications</dt><dd>Cybersecurity 101 (TryHackMe), Linux Privilege Escalation for Beginners (TCM Security)</dd>
+      </dl>
+    </section>
+
+    <section class="block view" id="resume">
+      <h2>Resume</h2>
+      <p class="intro">Results-driven cybersecurity professional with a strong foundation in network security, web application security, OSINT and vulnerability assessment. I use tools such as Nmap, Burp Suite, Wireshark and Metasploit, and I script in Python and Bash. I want to apply these skills to penetration testing and red team operations while helping an organization stay secure.</p>
+      <p class="intro"><a href="images/resume.pdf" target="_blank" rel="noopener noreferrer">Download my resume (PDF)</a></p>
+      <!-- Prefer a Drive link? Replace the line above with:
+      <p class="intro"><a href="https://drive.google.com/YOUR-LINK" target="_blank" rel="noopener noreferrer">View my resume</a></p> -->
+    </section>
+
+    <section class="block contact home-only" id="contact">
+      <h2>Get in touch</h2>
+      <p>I’m looking for entry-level security roles and internships, especially in penetration testing and red team work. Email me if you’d like to talk.</p>
+      <ul>
+        <li><a href="mailto:yerramsettypurandesh6.24@gmail.com">yerramsettypurandesh6.24@gmail.com</a></li>
+        <li><a href="https://github.com/Purandesh06" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/purandesh/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#resume">Resume</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 Yerramsetty Purandeshwar</footer>
+</div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
